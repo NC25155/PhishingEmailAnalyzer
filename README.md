@@ -1,7 +1,7 @@
 # Phishing Email Analyzer (NC25155 / NC25150)
 
 An educational Python project that checks email text for common phishing warning signs. It includes two graphical interfaces:
-- **Streamlit web GUI** — opens in a browser.
+- **Streamlit web GUI** — opens in a browser.   https://phishing-emailanalyzer.streamlit.app/
 - **Tkinter desktop GUI** — opens as a normal desktop window.
 
 ## Features
